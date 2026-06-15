@@ -1,0 +1,9 @@
+opencv-python
+tensorflow
+numpy
+matplotlib
+scikit-image
+opencv-python
+numpy
+tensorflow
+keras
